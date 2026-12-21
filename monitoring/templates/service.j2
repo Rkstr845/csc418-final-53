@@ -1,0 +1,11 @@
+[Unit]
+Description={{ item.name }}
+After=network-online.target
+
+[Service]
+User={{ item.name }}
+ExecStart={{ item.exec }}
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
