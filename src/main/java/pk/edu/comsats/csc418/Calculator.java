@@ -23,6 +23,6 @@ public class Calculator {
 
     // N = 53: K = (53 mod 9) + 2 = 10, C = 53 mod 13 = 1
     public int score(int x) {
-        return x * 10 + 1;
+        return x * 11 + 1;
     }
 }
